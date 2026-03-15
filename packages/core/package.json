@@ -1,6 +1,6 @@
 {
   "name": "@agentica/core",
-  "version": "0.44.0",
+  "version": "0.44.1",
   "description": "Agentic AI Library specialized in LLM Function Calling",
   "author": "Wrtn Technologies",
   "license": "MIT",
@@ -34,9 +34,9 @@
   ],
   "scripts": {
     "prepare": "ts-patch install && pnpm build:prompt",
-    "build": "rimraf lib && pnpm build:prompt && tsc && rollup -c && node build/post.js",
-    "build:prompt": "node build/prompt.js",
-    "dev": "rimraf lib && tsc --watch",
+    "build": "node init && rimraf lib && pnpm build:prompt && tsc && rollup -c && node build/post.js",
+    "build:prompt": "node init && node build/prompt.js",
+    "dev": "node init && rimraf lib && tsc --watch",
     "prepack": "pnpm run build",
     "lint": "eslint .",
     "format": "eslint --fix .",

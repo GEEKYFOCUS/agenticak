@@ -1,6 +1,7 @@
 {
-  "recommendations": [
-    "tekumara.typos-vscode",
-    "dbaeumer.vscode-eslint"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }

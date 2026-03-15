@@ -1,15 +1,15 @@
 {
   "name": "@agentica/test",
-  "version": "0.44.0",
+  "version": "0.44.1",
   "private": true,
   "description": "Test program of Agentica",
   "author": "Wrtn Technologies",
   "license": "MIT",
   "scripts": {
-    "build": "tsc --noEmit",
-    "dev": "tsc --watch --noEmit",
+    "build": "node init && tsc --noEmit",
+    "dev": "node init && tsc --watch --noEmit",
     "prepare": "ts-patch install",
-    "start": "ts-node src",
+    "start": "node init && ts-node src",
     "lint": "eslint .",
     "format": "eslint --fix ."
   },
