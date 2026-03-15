@@ -1,6 +1,6 @@
 {
   "name": "@agentica/station",
-  "version": "0.44.0",
+  "version": "0.44.1",
   "private": true,
   "packageManager": "pnpm@10.6.4",
   "description": "Agentic AI library specialized in LLM Function Calling",
@@ -37,8 +37,8 @@
     "pnpm": ">=10"
   },
   "scripts": {
-    "build": "pnpm -r build",
-    "build:packages": "pnpm --filter='./packages/**' -r build",
+    "build": "node init && pnpm -r build",
+    "build:packages": "node init && pnpm --filter='./packages/**' -r build",
     "package:latest": "pnpm --filter='./packages/**' -r publish --tag latest",
     "package:next": "bash next.bash",
     "preinstall": "npx only-allow pnpm",
@@ -74,31 +74,31 @@
   "changelogithub": {
     "types": {
       "feat": {
-        "title": "🚀 Features"
+        "title": "\ud83d\ude80 Features"
       },
       "fix": {
-        "title": "🐞 Bug Fixes"
+        "title": "\ud83d\udc1e Bug Fixes"
       },
       "perf": {
-        "title": "🏎 Performance"
+        "title": "\ud83c\udfce Performance"
       },
       "docs": {
-        "title": "📝 Documentation"
+        "title": "\ud83d\udcdd Documentation"
       },
       "test": {
-        "title": "✅ Tests"
+        "title": "\u2705 Tests"
       },
       "ci": {
-        "title": "🤖 CI"
+        "title": "\ud83e\udd16 CI"
       },
       "style": {
-        "title": "🎨 Styles"
+        "title": "\ud83c\udfa8 Styles"
       },
       "build": {
-        "title": "📦 Build"
+        "title": "\ud83d\udce6 Build"
       },
       "refactor": {
-        "title": "🔨 Code Refactoring"
+        "title": "\ud83d\udd28 Code Refactoring"
       }
     }
   }

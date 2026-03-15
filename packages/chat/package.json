@@ -1,7 +1,7 @@
 {
   "name": "@agentica/chat",
   "type": "module",
-  "version": "0.44.0",
+  "version": "0.44.1",
   "description": "Frontend Application of Agentica",
   "author": "Wrtn Technologies",
   "license": "MIT",
@@ -35,10 +35,10 @@
     "src"
   ],
   "scripts": {
-    "build": "pnpm --aggregate-output /^build:/",
-    "build:static": "rimraf dist && tsc -b && vite build",
-    "build:lib": "rimraf lib && rollup -c",
-    "dev": "vite",
+    "build": "node init && pnpm --aggregate-output /^build:/",
+    "build:static": "node init && rimraf dist && tsc -b && vite build",
+    "build:lib": "node init && rimraf lib && rollup -c",
+    "dev": "node init && vite",
     "lint": "eslint .",
     "format": "eslint --fix .",
     "prepare": "ts-patch install",
