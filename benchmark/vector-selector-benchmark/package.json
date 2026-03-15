@@ -1,6 +1,6 @@
 {
   "name": "vector-selector-benchmark",
-  "version": "0.44.0",
+  "version": "0.44.1",
   "author": "Wrtn Technologies",
   "license": "MIT",
   "homepage": "https://wrtnlabs.io",
@@ -14,7 +14,7 @@
   "main": "src/main.ts",
   "scripts": {
     "prepare": "ts-patch install",
-    "start": "ts-node src/main.ts",
+    "start": "node init && ts-node src/main.ts",
     "lint": "eslint .",
     "format": "eslint --fix ."
   },

@@ -1,17 +1,17 @@
 {
   "name": "@agentica/website",
-  "version": "0.44.0",
+  "version": "0.44.1",
   "description": "Agentica Website",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
+    "dev": "node init && next",
+    "build": "node init && next build",
     "prebuild": "pnpm --aggregate-output /^prebuild:/",
     "prebuild:typedoc": "node build/typedoc",
     "prebuild:playground": "node build/playground",
     "postbuild": "pnpm --aggregate-output /^postbuild:/",
     "postbuild:sitemap": "next-sitemap",
     "postbuild:pagefind": "pagefind --site .next/server/app --output-path out/_pagefind",
-    "start": "next start",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "repository": {
